@@ -1,4 +1,4 @@
-FROM denoland/deno:bin@sha256:74bca2de49326b26819757c96ba4f88a1dc38e4e63e02793a34891a5f5e704b9 AS deno
+FROM denoland/deno:bin@sha256:dcadea25f8b10026c9242f00d966e51563ef3adaee5d25cc9d2ae416835980c6 AS deno
 
 FROM ghcr.io/firecracker-github-runner/ubuntu-kernel-dev-image:main@sha256:60e6638d634578515d8107bc1b0e6879660600b23bc7f878db07e5e7ede8602f
 
